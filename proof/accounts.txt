@@ -1,0 +1,7 @@
+ali203 : ali203 sales203
+sara203 : sara203 sales203
+omar203 : omar203 hr203
+zara203 : zara203 hr203
+drwx------ 2 root root     4096 Dec 31 02:41 /srv/backups
+drwxrws--- 2 root hr203    4096 Dec 31 02:41 /srv/hr203
+drwxrws--- 2 root sales203 4096 Dec 31 02:41 /srv/sales203
